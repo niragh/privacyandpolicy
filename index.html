@@ -1,320 +1,273 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Kerala Wins | Kerala Lottery Results App</title>
-  
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="Official Privacy Policy for the Kerala Wins mobile app. Learn how we secure your data locally with AES-GCM encryption and respect your privacy.">
-  <meta name="keywords" content="Kerala Wins, Kerala Lottery Results, Privacy Policy, Data Encryption, Kerala Wins App">
-  <meta name="author" content="Kerala Wins Team">
-  <meta name="robots" content="index, follow">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy Policy - Kerala Wins | Kerala Lottery Results App">
-  <meta property="og:description" content="Official Privacy Policy for the Kerala Wins mobile app. Learn how we secure your data locally with AES-GCM encryption and respect your privacy.">
-  <meta property="og:url" content="https://nirag.github.io/privacyandpolicy/">
-  <meta property="og:image" content="https://nirag.github.io/privacyandpolicy/assets/og-image.png">
-  
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - QuickSend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b141a;
+            --card-bg: #111b21;
+            --text-primary: #e9edef;
+            --text-secondary: #8696a0;
+            --accent-color: #00a884;
+            --accent-hover: #00af9c;
+            --border-color: #222e35;
+            --shadow: 0 8px 30px rgba(0,0,0,0.3);
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #f0f2f5;
+                --card-bg: #ffffff;
+                --text-primary: #111b21;
+                --text-secondary: #667781;
+                --accent-color: #008069;
+                --accent-hover: #017561;
+                --border-color: #e9edef;
+                --shadow: 0 8px 30px rgba(11, 20, 26, 0.08);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 48px;
+            box-shadow: var(--shadow);
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 30px;
+        }
+
+        .logo-container {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 72px;
+            height: 72px;
+            background-color: var(--accent-color);
+            border-radius: 20px;
+            margin-bottom: 16px;
+            color: #ffffff;
+            box-shadow: 0 4px 20px rgba(0, 168, 132, 0.3);
+        }
+
+        .logo-icon {
+            font-size: 36px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            color: var(--accent-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-primary);
+            font-size: 15px;
+            opacity: 0.95;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+            padding-left: 8px;
+        }
+
+        li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: var(--text-primary);
+            opacity: 0.95;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 20px;
+            position: absolute;
+            left: 4px;
+            top: -2px;
+        }
+
+        .highlight-card {
+            background-color: rgba(0, 168, 132, 0.08);
+            border: 1px dashed var(--accent-color);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+
+        .highlight-card p {
+            margin-bottom: 0;
+            font-weight: 500;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 16px;
+            }
+            .container {
+                padding: 24px;
+                border-radius: 16px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
 </head>
 <body>
-
-  <!-- Sticky Glassmorphic Header -->
-  <header>
-    <div class="container nav-wrapper">
-      <a href="#" class="logo" id="logo-nav">
-        <div class="logo-icon">K</div>
-        <div class="logo-text">Kerala <span>Wins</span></div>
-      </a>
-      
-      <div class="nav-actions">
-        <!-- Theme Toggle Button -->
-        <button class="btn-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
-          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3a6. 6. 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
-          </svg>
-        </button>
-        
-        <!-- Print / PDF Export Button -->
-        <button class="btn-print" id="print-button" title="Save policy as PDF / Print">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="6 9 6 2 18 2 18 9"></polyline>
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-            <rect x="6" y="14" width="12" height="8"></rect>
-          </svg>
-          <span>Save PDF</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero Intro Section -->
-  <section class="hero">
     <div class="container">
-      <span class="badge">Version 1.0.0</span>
-      <h1>Privacy Policy</h1>
-      <p>Effective Date: June 25, 2026</p>
-      <p>Your trust and privacy are paramount. Learn how the Kerala Wins app handles and secures your data on your device.</p>
+        <header>
+            <div class="logo-container">
+                <span class="logo-icon">QS</span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">Effective Date: July 5, 2026 | Last Updated: July 5, 2026</div>
+        </header>
+
+        <main>
+            <section>
+                <p>Welcome to <strong>QuickSend</strong>. We are committed to protecting your privacy. This Privacy Policy details how we handle information in connection with the QuickSend mobile application (the "App") designed for Android devices.</p>
+            </section>
+
+            <section>
+                <h2>1. Information We Collect</h2>
+                <p>Our core philosophy is absolute privacy. We believe that your personal messaging data belongs solely to you.</p>
+                <div class="highlight-card">
+                    <p>✨ <strong>No Data Collection:</strong> QuickSend does not collect, capture, transmit, or store any personal data, phone numbers, contact details, or message content on any external servers.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>2. Local Storage</h2>
+                <p>To enhance your experience, QuickSend features a history list containing details about the numbers you have sent messages to. Please note:</p>
+                <ul>
+                    <li>All history details (phone numbers and timestamps) are stored <strong>strictly locally</strong> on your device's secure storage.</li>
+                    <li>This data is never shared, uploaded, or backed up to any server by the App.</li>
+                    <li>You have complete control over this data. You can clear the entire history at any time through the "Clear History" action in the App settings.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Third-Party Integrations (WhatsApp)</h2>
+                <p>QuickSend acts as a helper utility that opens standard Android intents using WhatsApp API links (e.g., <code>https://api.whatsapp.com/send</code>).</p>
+                <ul>
+                    <li>When you press "Open in WhatsApp", you are redirected to the official WhatsApp application installed on your device.</li>
+                    <li>Any interaction, conversation, or data transfer occurring within WhatsApp is governed exclusively by the <a href="https://www.whatsapp.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">WhatsApp Privacy Policy</a>. We do not have access to, nor do we monitor, your chats.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Device Permissions</h2>
+                <p>The App requests standard Android permissions necessary for operation:</p>
+                <ul>
+                    <li><strong>Internet Permission (<code>android.permission.INTERNET</code>):</strong> Used solely to verify connectivity and dispatch API link triggers to open the messaging platform.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Children's Privacy</h2>
+                <p>Since we do not collect any personal data, our App is safe for users of all ages, including children. We do not knowingly solicit or collect data from anyone.</p>
+            </section>
+
+            <section>
+                <h2>6. Changes to this Policy</h2>
+                <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page with the updated "Effective Date". You are advised to review this page periodically for any modifications.</p>
+            </section>
+
+            <section>
+                <h2>7. Contact Us</h2>
+                <p>If you have any questions or feedback regarding this Privacy Policy, please contact us at:</p>
+                <p>📧 Email: <a href="mailto:support@niragprojects.com">support@niragprojects.com</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 QuickSend. Built by <a href="https://github.com/niragh" target="_blank" rel="noopener noreferrer">Nirag Projects</a>. All rights reserved.</p>
+        </footer>
     </div>
-  </section>
-
-  <!-- Search Engine bar -->
-  <div class="container">
-    <div class="search-container">
-      <div class="search-input-wrapper">
-        <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input type="text" class="search-input" id="policy-search" placeholder="Search privacy clauses (e.g. encryption, notifications, data)..." aria-label="Search policy clauses">
-      </div>
-      <div class="search-results-summary" id="search-summary">Found <span id="match-count">0</span> matches matching your search.</div>
-    </div>
-  </div>
-
-  <!-- Content Container with Sidebar Layout -->
-  <main class="container main-grid">
-    
-    <!-- Table of Contents Sidebar -->
-    <aside class="toc-sidebar">
-      <div class="toc-title">ON THIS PAGE</div>
-      <nav class="toc-list" aria-label="Table of contents">
-        <a href="#introduction" class="toc-link active">1. Introduction</a>
-        <a href="#data-handling" class="toc-link">2. Data Collection & Usage</a>
-        <a href="#local-security" class="toc-link">3. Encryption & Security</a>
-        <a href="#device-permissions" class="toc-link">4. App Permissions</a>
-        <a href="#disclaimers" class="toc-link">5. Important Disclaimers</a>
-        <a href="#user-control" class="toc-link">6. Your Rights & Controls</a>
-      </nav>
-    </aside>
-
-    <!-- Detailed Policy Sections -->
-    <section class="content-wrapper">
-      
-      <!-- 1. Introduction -->
-      <article class="policy-section" id="introduction">
-        <h2>1. Introduction</h2>
-        <p>Welcome to <strong>Kerala Wins</strong> (the "Application"), a utilities application designed to display public results of draws, schedules, and charts issued by the Directorate of Kerala State Lotteries. The Application is built with compose UI components, prioritizing accessibility, and lightning-fast local performance.</p>
-        
-        <div class="policy-alert">
-          <svg class="policy-alert-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-          </svg>
-          <div class="policy-alert-text">
-            <strong>Zero Server Tracking:</strong> We operate under a strict privacy-first model. We do not maintain user accounts, do not run telemetry servers, and never upload your personal search history to any external server.
-          </div>
-        </div>
-
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>App Purpose</h3>
-              <p>Kerala Wins displays daily results, historical listings, PDF gazette records, and comprehensive prize breakdowns for low and high tier wins to assist users in validating lottery tickets in Kerala, India.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. Data Collection & Usage -->
-      <article class="policy-section" id="data-handling">
-        <h2>2. Data Collection & Usage</h2>
-        <p>Unlike standard applications that harvest user data for advertisement profiles, Kerala Wins is built to run entirely locally. The application stores only what is required to provide the core experience.</p>
-        
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Offline Caching & Database</h3>
-              <p>To enable fast offline access, historical results (raw JSON draw responses) and ticket searches are cached locally on your device within a secure SQLite database using standard Room architecture.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>No Personal Identifiable Information (PII)</h3>
-              <p>We do not collect names, phone numbers, email addresses, geographical coordinates, device contacts, or Google Account profiles. Your searches and interactions never leave your device.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>No Third-Party Analytics Tracks</h3>
-              <p>We do not integrate crash telemetry libraries or usage tracking metrics that identify your interaction flows. We respect your digital boundaries.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. Encryption & Security -->
-      <article class="policy-section" id="local-security">
-        <h2>3. Encryption & Security</h2>
-        <p>Security is not an afterthought. Any local data stored by the Application is secured using state-of-the-art cryptographic frameworks on the Android OS.</p>
-        
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>AES-GCM Encryption</h3>
-              <p>Your search history and specific ticket queries are encrypted locally using AES-GCM cryptography (specifically standard <code>AES/GCM/NoPadding</code> transformation). This guarantees confidentiality and tamper-proof protection of your history logs.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m-5-3a3 3 0 00-3 3m12 8a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h2m3 0h4a2 2 0 012 2v4a2 2 0 01-2 2h-4a2 2 0 01-2-2V9z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Hardware-Backed Keystore</h3>
-              <p>The cryptographic keys are generated and managed by the hardware-backed <strong>Android KeyStore System</strong> (under the alias <code>kerala_wins_key</code>). The keys never enter the application's memory in plaintext, blocking malware or other apps from reading your search configurations.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 4. Device Permissions -->
-      <article class="policy-section" id="device-permissions">
-        <h2>4. App Permissions</h2>
-        <p>To run effectively on your Android device, the Application requests a minimal set of system permissions. We only request permissions necessary to execute features you directly use.</p>
-        
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Internet Access (<code>INTERNET</code>)</h3>
-              <p>Required to fetch official results, verify winning codes, and load the official PDF gazettes from public servers during draw analysis updates.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Notification Alerts (<code>POST_NOTIFICATIONS</code>)</h3>
-              <p>For users who enable "Live Draw Alerts" or "Bumper Alerts" in the settings, the app uses system notifications to inform you instantly when the official draw finishes (around 3:00 PM standard draw times).</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Alarms & Scheduling (<code>SCHEDULE_EXACT_ALARM</code>)</h3>
-              <p>Used to set precise background timers (`NotificationScheduler`) to trigger exactly at the draw announcement times without draining your battery in the background.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 5. Important Disclaimers -->
-      <article class="policy-section" id="disclaimers">
-        <h2>5. Important Disclaimers</h2>
-        <p>Because Kerala Wins delivers financial-related results (lottery verification), we provide transparency about the source of our information and our legal standing.</p>
-        
-        <div class="policy-alert" style="background-color: rgba(245, 158, 11, 0.05); border-color: rgba(245, 158, 11, 0.25); border-left: 4px solid var(--accent-base);">
-          <svg class="policy-alert-icon" style="color: var(--accent-base);" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
-          </svg>
-          <div class="policy-alert-text" style="color: var(--text-secondary);">
-            <strong>Disclaimer:</strong> This application is entirely independent. We are <strong>not affiliated with, sponsored by, or endorsed by</strong> the Directorate of Kerala State Lotteries, the Government of Kerala, or any state-run entity.
-          </div>
-        </div>
-
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Source of Information</h3>
-              <p>All results shown in the App are extracted directly from official bulletins published by the Kerala Lottery Department. However, errors may occur in automated parsing. You must always confirm your draw tickets in the official government gazette before taking any action or claiming prizes.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>No Financial Transactions</h3>
-              <p>Kerala Wins is purely an information resource app. We do not sell lottery tickets, do not process lottery ticket payments, and do not distribute prize money directly. All claims must follow the official procedures detailed in the "Guide" tab.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 6. Your Rights & Controls -->
-      <article class="policy-section" id="user-control">
-        <h2>6. Your Rights & Controls</h2>
-        <p>Because all data remains strictly under your control on your physical device, we give you built-in mechanisms to clear, modify, or restrict any stored info.</p>
-        
-        <div class="clause-list">
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Clear All Cache Data</h3>
-              <p>You can purge all stored databases, encrypted keys, and cache instantly. Open the **Guide** tab in the app, scroll to the bottom, and click the red <strong>CLEAR ALL DATA & CACHE</strong> button. This completely wipes all references from SQLite and preferences store immediately.</p>
-            </div>
-          </div>
-
-          <div class="clause-item">
-            <div class="clause-icon">
-              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-            </div>
-            <div class="clause-content">
-              <h3>Notification Preferences</h3>
-              <p>You have full autonomy over alerts. Live notifications and Bumper updates can be toggled on/off individually within the settings panel of the Guide screen.</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-    </section>
-  </main>
-
-  <!-- Sticky Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-logo">
-        <div class="footer-logo-text">Kerala <span>Wins</span></div>
-      </div>
-      <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="#introduction" class="footer-link">Home</a>
-        <a href="#data-handling" class="footer-link">Data Policy</a>
-        <a href="#local-security" class="footer-link">Security</a>
-        <a href="#disclaimers" class="footer-link">Disclaimers</a>
-      </nav>
-      <p class="footer-copy">&copy; 2026 Kerala Wins App. All rights reserved. This site is hosted on GitHub Pages.</p>
-    </div>
-  </footer>
-
-  <!-- Script Logic -->
-  <script src="script.js"></script>
 </body>
 </html>
